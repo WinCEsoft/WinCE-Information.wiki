@@ -1,4 +1,18 @@
 [[Image:OEMCarRadio.png]]
 
-* https://archive.org/details/WinCEOEMCarRadioNissanX-Trail2018 
-* https://archive.org/details/WinCEOEMCarRadioNissanX-Trail2018Information
+==General Information==
+* Program Memory: 204MB
+* Storage Memory: 1.59MB
+* Hive Disk: 1.93MB
+* BT Disk: 14.9MB
+* System: MT3360_CE60_W1406_7881
+* MT33XX 6.0
+* 206MB RAM
+* MS Windows CD Version 6.00
+* Procesor Type: MediaTek ARM1176JZF-S mt33xx
+* Video: 800x400 pixeles, 32-bits
+
+==Links==
+
+* [https://archive.org/details/WinCEOEMCarRadioNissanX-Trail2018 Manual]
+* [https://archive.org/details/WinCEOEMCarRadioNissanX-Trail2018Information System Information]
