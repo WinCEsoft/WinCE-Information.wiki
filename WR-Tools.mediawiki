@@ -2,6 +2,11 @@
 [[Image:WR-Tools_002.jpg]]
 
 
+* Version 3.0 (2007)
+* Author: W. Rolke
+* Freeware
+
+
 ![WR-Tools_002](https://github.com/user-attachments/assets/04f580eb-822c-4ef2-a2cd-7b4794d2186a)
 
 
