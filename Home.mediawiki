@@ -4,7 +4,7 @@
 ===Useful Software===
 * [[EasyConnected]]
 * [[Navitel]]
-* [[WR-Tools ResInfo]]
+* [[WR‐Tools ResInfo]]
 
 
 ===WinCE Car Radio Information===
