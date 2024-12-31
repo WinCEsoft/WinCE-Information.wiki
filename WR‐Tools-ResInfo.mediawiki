@@ -14,5 +14,3 @@ This utility will bring you system information of you WinCE device like memory a
 
 ==Links==
 * [http://www.wolfgang-rolke.de/wince/ Website]
-
-[[Category:Software]]
