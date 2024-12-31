@@ -3,6 +3,7 @@
 
 ### Useful Software
 * EasyConnected
+* Navitel
 
 
 ### WinCE Car Radio Information
